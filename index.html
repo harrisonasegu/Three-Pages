@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Sass/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <div class="wrap">
+        <div class="header-wrap">
+            <div class="logo"><img src="Images/acra.webp" alt=""></div>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Services</a></li>
+                </ul>
+            </nav>
+            <div class="phone">
+                <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+                    Click Me
+                  </a>
+                 
+                  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+                    <div class="offcanvas-header">
+                      <h5 class="offcanvas-title" id="offcanvasExampleLabel"></h5>
+                      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                      <div>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        </ul>
+                      </div>
+                    
+                    </div>
+                  </div>
+            </div>
+        </div>
+        <div class="slider">
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="Images/gettyimages-143071519-612x612.jpg" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="Images/gettyimages-1440718884-612x612.jpg" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="Images/gettyimages-480952865-612x612.jpg" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+        </div>
+        <div class="contents-image">
+            <div class="contents">
+                <h1>We're Dev</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae porro esse quod? Veritatis libero odio quos aspernatur id distinctio nemo eligendi, consequatur autem illo quisquam ut sint at, voluptates ab eum eius. Consequatur sunt ex excepturi possimus vel aperiam aut, magnam sit, voluptatem suscipit asperiores temporibus reprehenderit, libero impedit provident. Quidem in quia placeat! Animi excepturi impedit, inventore odit ducimus magnam, unde sunt eveniet nihil minima tempore vitae at id voluptatibus repellat maiores provident. Quibusdam dolorum nam, ab explicabo saepe suscipit consequatur dolor similique aliquid. Laborum quidem veritatis ratione iste, harum neque beatae error sit earum fugiat aperiam quibusdam magnam quasi atque quia minus praesentium culpa in facilis et at quo. Itaque dolorum, amet nesciunt sed beatae culpa excepturi doloribus qui! Voluptas quibusdam provident fugiat, nostrum nam deserunt! Ullam harum error voluptatibus reprehenderit sint rerum deleniti fugiat quo, laborum deserunt dolores, architecto quia consequatur possimus animi modi id ducimus ipsam exercitationem nihil? Voluptatem cupiditate nulla mollitia magni quisquam, tempore quam dolorum accusamus minus, tenetur iste, suscipit quidem? Eveniet nisi debitis necessitatibus omnis saepe deserunt rerum fugiat! Nobis commodi, enim doloribus nesciunt reprehenderit veritatis sunt perspiciatis tempore iste consequuntur, quod blanditiis, corporis facere! Voluptas numquam, delectus vel esse fuga quibusdam ab?
+                </p>
+                <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="image">
+                <img src="Images/gettyimages-482362583-612x612.jpg" alt="">
+            </div>
+        </div>
+        <section class="counter-wrap">
+            <div class="counter">
+                <h1>Counter</h1>
+                <div id="value">0</div>
+                <div class="btn-set">
+                    <button id="decrease" type="button" class="btn btn-outline-primary">Primary</button>
+                    <button id="reset" type="button" class="btn btn-outline-secondary">Secondary</button>
+                    <button id="increase" type="button" class="btn btn-outline-success">Success</button>
+                </div>
+            </div>
+        </section>
+        <div class="footer">
+            <div class="p">
+                <a href="">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quod culpa commodi praesentium maxime aliquid eligendi, ratione assumenda sunt perspiciatis nam modi velit enim nostrum rem dolore sapiente repellat maiores provident, doloribus voluptatem voluptate animi eum! Similique saepe, dolorem cumque corrupti totam quos consequuntur molestias earum, nobis fugiat ipsa. Dolores, officiis.
+                </a>
+            </div>
+            <div class="pp">
+                <p>USEFUL LINKS</p>
+                <p>
+                    <a href="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat perferendis ex officiis suscipit corrupti nesciunt hic, iste magnam at similique atque quisquam tenetur quaerat nihil praesentium obcaecati laboriosam quibusdam quod cumque possimus distinctio. Dicta natus ipsam iste culpa vitae minima!</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
